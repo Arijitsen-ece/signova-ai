@@ -63,7 +63,7 @@ Simply upload an image or use your camera, and Signova AI will:
 https://signova-ai-zp5opvprkxwbcpg5mrxyq8.streamlit.app/
 
 **💻 GitHub Repository**  
-https://github.com/Arijitsen-ece/signova
+https://github.com/Arijitsen-ece/signova-ai
 
 
 # 🎯 Problem Statement
