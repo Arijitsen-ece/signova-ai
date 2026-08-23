@@ -57,6 +57,15 @@ Simply upload an image or use your camera, and Signova AI will:
 
 ---
 
+## 🌐 Live Demo
+
+**🚀 Streamlit App**  
+https://signova-ai-zp5opvprkxwbcpg5mrxyq8.streamlit.app/
+
+**💻 GitHub Repository**  
+https://github.com/Arijitsen-ece/signova
+
+
 # 🎯 Problem Statement
 
 Millions of people encounter unfamiliar traffic signs while travelling, especially in multilingual regions. Traditional navigation apps rarely explain **what the sign actually means**.
