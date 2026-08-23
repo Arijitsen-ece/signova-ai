@@ -145,6 +145,33 @@ Signova-AI/
 └── README.md
 ```
 
+## 🏗 System Architecture
+
+```mermaid
+flowchart TD
+
+A[📷 Camera / Upload] --> B[🖼 Pillow Image Processing]
+
+B --> C[🔤 EasyOCR Text Extraction]
+
+C --> D[🤖 Gemini 2.5 Flash Vision]
+
+D --> E[✅ Pydantic Schema Validation]
+
+E --> F[⚡ Risk Engine]
+
+F --> G[(🗄 SQLite Database)]
+
+G --> H[📊 Dashboard]
+G --> I[📁 History]
+G --> J[🗺 Interactive Map]
+G --> K[📄 PDF Report]
+
+F --> L[🔊 gTTS Voice Output]
+```
+
+
+
 ---
 
 # 🚀 Technology Stack
