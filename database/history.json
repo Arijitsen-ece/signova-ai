@@ -1,0 +1,171 @@
+[
+  {
+    "id": "84358822-7bd8-4370-80b4-eee0a14babec",
+    "timestamp": "2026-08-22T20:08:27.101747+00:00",
+    "image_hash": "1fdf9c0f690c54c313f10746e7ad637dae70d474c922fde4b3686484d20d2b36",
+    "sign_type": "Parking Restriction",
+    "confidence": 100,
+    "quick_meaning": "This sign indicates that parking is prohibited in the area where it is displayed. You must not park your vehicle here.",
+    "restrictions": [
+      "Parking is prohibited"
+    ],
+    "warnings": [],
+    "recommended_actions": [
+      "Do not park your vehicle in this location"
+    ],
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "cef9f1e8-9949-47a0-b13e-75f0dc19b3e3",
+    "timestamp": "2026-08-22T20:08:47.805298+00:00",
+    "image_hash": "c02beb737f98afa39d6523dd88cb25035534b27d8185d272a7bc96656933fc97",
+    "sign_type": "Parking Restriction",
+    "confidence": 98,
+    "quick_meaning": "This sign indicates that parking is prohibited in both directions from where the sign is posted.",
+    "restrictions": [
+      "No parking is allowed in the area indicated by the arrows (both left and right from the sign's position)."
+    ],
+    "warnings": [],
+    "recommended_actions": [
+      "Do not park your vehicle in either direction from this sign."
+    ],
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "969b12fd-76e2-4ef8-9aab-795f9fd7308c",
+    "timestamp": "2026-08-22T20:09:07.892434+00:00",
+    "image_hash": "c02beb737f98afa39d6523dd88cb25035534b27d8185d272a7bc96656933fc97",
+    "sign_type": "Parking Restriction",
+    "confidence": 98,
+    "quick_meaning": "This sign indicates that parking is prohibited in both directions from where the sign is posted. Drivers should not park their vehicles in the area covered by this restriction.",
+    "restrictions": [
+      "No parking is allowed",
+      "The parking restriction applies in both directions from the sign"
+    ],
+    "warnings": [],
+    "recommended_actions": [
+      "Do not park your vehicle in the area indicated by this sign",
+      "Look for alternative parking spaces outside the restricted zone"
+    ],
+    "location_city": "Kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639
+  },
+  {
+    "id": "0cc5f6cd-7d37-48c8-bea4-96826923359a",
+    "report_id": "SGN-20260823-412F",
+    "timestamp": "2026-08-23T15:17:27.745199+00:00",
+    "image_hash": "d7f3003b5d1a3c79f55a3454bb0588555b1da9579c6ae34d770a3dda28b6db11",
+    "sign_type": "No Sign Detected",
+    "confidence": 0,
+    "quick_meaning": "No public sign, notice, map, or warning is visible in this image. The image primarily shows a person and an arm pointing.",
+    "hindi": "इस छवि में कोई सार्वजनिक संकेत, सूचना, नक्शा या चेतावनी दिखाई नहीं दे रही है। छवि मुख्य रूप से एक व्यक्ति और एक इशारा करती हुई भुजा दिखाती है।",
+    "bengali": "এই ছবিতে কোনো পাবলিক সাইন, নোটিশ, মানচিত্র বা সতর্কতা দৃশ্যমান নয়। ছবিটি মূলত একজন ব্যক্তি এবং একটি নির্দেশক হাত দেখাচ্ছে।",
+    "ocr_text": "b.\nei a .?",
+    "restrictions": [],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "7b470df9-d3ee-4397-86ad-355c1076fe6b",
+    "report_id": "SGN-20260823-1FD1",
+    "timestamp": "2026-08-23T15:26:17.982438+00:00",
+    "image_hash": "cabf83be8ddb9bec7f767f7664e4e8daaa5dada1a6142471d6a201d0803a0bfa",
+    "sign_type": "Parking Information",
+    "confidence": 100,
+    "quick_meaning": "This sign indicates a parking area or facility for cars. Drivers can expect to find available parking for their vehicles.",
+    "hindi": "यह संकेत कारों के लिए पार्किंग क्षेत्र या सुविधा को दर्शाता है। चालक अपने वाहनों के लिए उपलब्ध पार्किंग की उम्मीद कर सकते हैं।",
+    "bengali": "এই চিহ্নটি গাড়ির জন্য একটি পার্কিং এলাকা বা সুবিধা নির্দেশ করে। চালকরা তাদের গাড়ির জন্য উপলব্ধ পার্কিং খুঁজে পাওয়ার আশা করতে পারেন।",
+    "ocr_text": "",
+    "restrictions": [],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "f9b5aa14-1612-46b1-a9d3-079cc0f6e3ba",
+    "report_id": "SGN-20260823-78A6",
+    "timestamp": "2026-08-23T15:27:22.104151+00:00",
+    "image_hash": "cabf83be8ddb9bec7f767f7664e4e8daaa5dada1a6142471d6a201d0803a0bfa",
+    "sign_type": "Parking Information",
+    "confidence": 98,
+    "quick_meaning": "This sign indicates that parking is available in the vicinity. It is a universal symbol for a parking area.",
+    "hindi": "यह चिह्न दर्शाता है कि आस-पास पार्किंग उपलब्ध है। यह पार्किंग क्षेत्र के लिए एक सार्वभौमिक प्रतीक है।",
+    "bengali": "এই চিহ্নটি নির্দেশ করে যে আশেপাশে পার্কিং উপলব্ধ। এটি একটি পার্কিং এলাকার জন্য একটি সর্বজনীন প্রতীক।",
+    "ocr_text": "",
+    "restrictions": [],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": "Kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639
+  },
+  {
+    "id": "1523ede8-ae68-4ea1-9d48-e3af4e75f43e",
+    "report_id": "SGN-20260823-262F",
+    "timestamp": "2026-08-23T15:29:21.813872+00:00",
+    "image_hash": "1fdf9c0f690c54c313f10746e7ad637dae70d474c922fde4b3686484d20d2b36",
+    "sign_type": "Parking Restriction",
+    "confidence": 100,
+    "quick_meaning": "This sign indicates that parking is strictly prohibited in this area. Vehicles must not be parked where this sign is displayed.",
+    "hindi": "यह संकेत दर्शाता है कि इस क्षेत्र में पार्किंग सख्त वर्जित है। इस संकेत के प्रदर्शित होने वाले स्थान पर वाहन पार्क नहीं किए जाने चाहिए।",
+    "bengali": "এই চিহ্নটি নির্দেশ করে যে এই এলাকায় পার্কিং কঠোরভাবে নিষিদ্ধ। এই চিহ্নটি যেখানে প্রদর্শিত হয় সেখানে যানবাহন পার্ক করা যাবে না।",
+    "ocr_text": "y — ne =\n, y ™ .\ny 4 ~ )\ni yy, N ‘\n{ | ia Y , \\\np | |\n{ \\ 4\nq y - |\n7 \\ i { |\n% F y",
+    "restrictions": [
+      "No parking"
+    ],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": "Kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639
+  },
+  {
+    "id": "49cccc97-3d17-4d6e-8d5d-dd1824b917e0",
+    "report_id": "SGN-20260823-3264",
+    "timestamp": "2026-08-23T16:03:18.567126+00:00",
+    "image_hash": "010c63ee706c08b8a1f6e936d64e821b1307c80c8eaf6eb88f43d472f1ce02e7",
+    "sign_type": "Parking Restriction",
+    "confidence": 98,
+    "quick_meaning": "This sign indicates a paid parking zone with a maximum duration of 1 hour, applicable to the area directly below the sign.",
+    "hindi": "यह संकेत एक भुगतान वाले पार्किंग क्षेत्र को दर्शाता है जिसकी अधिकतम अवधि 1 घंटा है, जो सीधे संकेत के नीचे के क्षेत्र पर लागू होता है।",
+    "bengali": "এই সাইনটি একটি প্রদত্ত পার্কিং জোন নির্দেশ করে যার সর্বোচ্চ সময়কাল ১ ঘন্টা, যা সরাসরি সাইনের নিচের এলাকার জন্য প্রযোজ্য।",
+    "ocr_text": "1 HOUR",
+    "restrictions": [
+      "Maximum parking duration is 1 hour",
+      "Payment is required for parking"
+    ],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": "London",
+    "lat": 51.5074,
+    "lon": -0.1278
+  },
+  {
+    "id": "aa21729c-7f11-4ec7-ae0d-3f69ae2126c2",
+    "report_id": "SGN-20260824-4ACA",
+    "timestamp": "2026-08-23T18:42:25.902888+00:00",
+    "image_hash": "c791560c39d5f87c6594e87885fabc44f1fc0c53efdb79fea4c60593c1202227",
+    "sign_type": "Transit Map",
+    "confidence": 65,
+    "quick_meaning": "This is a map of the Kolkata Metro system, displaying both operational and under-construction or planned metro lines and stations across the city. It helps users navigate the metro network.",
+    "hindi": "यह कोलकाता मेट्रो प्रणाली का एक नक्शा है, जो शहर भर में चालू और निर्माणाधीन/योजनाबद्ध मेट्रो लाइनों और स्टेशनों को दर्शाता है। यह उपयोगकर्ताओं को मेट्रो नेटवर्क को समझने में मदद करता है।",
+    "bengali": "এটি কলকাতা মেট্রো ব্যবস্থার একটি মানচিত্র, যা শহর জুড়ে চালু এবং নির্মাণাধীন/পরিকল্পিত মেট্রো লাইন এবং স্টেশনগুলি প্রদর্শন করে। এটি ব্যবহারকারীদের মেট্রো নেটওয়ার্ক নেভিগেট করতে সহায়তা করে।",
+    "ocr_text": "KOLKATA METRO MAP Operational Under Construction/Planned Dum Dum Esplanade Tollygunge New Garia Salt Lake Sector V",
+    "restrictions": [],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  }
+]

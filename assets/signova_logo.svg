@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="mainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#4F46E5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.20"/>
+      <stop offset="45%" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0a0618" stop-opacity="0.92"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="glint" cx="30%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="outerGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="nodeGlowFilter" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="handleGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="lensClip">
+      <circle cx="200" cy="200" r="126"/>
+    </clipPath>
+  </defs>
+  <circle cx="200" cy="200" r="165" fill="url(#halo)" opacity="0.7"/>
+  <circle cx="200" cy="200" r="143" fill="none" stroke="url(#mainGrad)" stroke-width="22" opacity="0.3" filter="url(#softBlur)"/>
+  <circle cx="200" cy="200" r="143" fill="none" stroke="url(#mainGrad)" stroke-width="16" opacity="0.95" filter="url(#outerGlow)"/>
+  <circle cx="200" cy="200" r="135" fill="none" stroke="url(#glassEdge)" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="200" cy="200" r="126" fill="url(#lensGlass)"/>
+  <g clip-path="url(#lensClip)">
+    <g stroke="url(#mainGrad)" stroke-width="1.2" fill="none" opacity="0.45">
+      <line x1="200" y1="200" x2="200" y2="130"/>
+      <line x1="200" y1="200" x2="260" y2="158"/>
+      <line x1="200" y1="200" x2="270" y2="220"/>
+      <line x1="200" y1="200" x2="248" y2="268"/>
+      <line x1="200" y1="200" x2="165" y2="272"/>
+      <line x1="200" y1="200" x2="138" y2="245"/>
+      <line x1="200" y1="200" x2="130" y2="200"/>
+      <line x1="200" y1="200" x2="140" y2="158"/>
+      <line x1="200" y1="130" x2="260" y2="158"/>
+      <line x1="260" y1="158" x2="270" y2="220"/>
+      <line x1="270" y1="220" x2="248" y2="268"/>
+      <line x1="248" y1="268" x2="165" y2="272"/>
+      <line x1="165" y1="272" x2="138" y2="245"/>
+      <line x1="138" y1="245" x2="130" y2="200"/>
+      <line x1="130" y1="200" x2="140" y2="158"/>
+      <line x1="140" y1="158" x2="200" y2="130"/>
+      <line x1="200" y1="130" x2="270" y2="220"/>
+      <line x1="260" y1="158" x2="248" y2="268"/>
+      <line x1="270" y1="220" x2="165" y2="272"/>
+      <line x1="248" y1="268" x2="138" y2="245"/>
+      <line x1="165" y1="272" x2="130" y2="200"/>
+      <line x1="138" y1="245" x2="140" y2="158"/>
+      <line x1="130" y1="200" x2="200" y2="130"/>
+      <line x1="140" y1="158" x2="270" y2="220"/>
+      <line x1="200" y1="170" x2="230" y2="188"/>
+      <line x1="230" y1="188" x2="222" y2="220"/>
+      <line x1="222" y1="220" x2="192" y2="228"/>
+      <line x1="192" y1="228" x2="172" y2="208"/>
+      <line x1="172" y1="208" x2="178" y2="180"/>
+      <line x1="178" y1="180" x2="200" y2="170"/>
+    </g>
+    <circle cx="200" cy="130" r="6.5" fill="#00D4FF" opacity="0.9" filter="url(#nodeGlowFilter)"/>
+    <circle cx="200" cy="130" r="3.5" fill="#ffffff" opacity="0.85"/>
+    <circle cx="260" cy="158" r="6" fill="#4F46E5" opacity="0.9" filter="url(#nodeGlowFilter)"/>
+    <circle cx="260" cy="158" r="3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="270" cy="220" r="6.5" fill="#00D4FF" opacity="0.85" filter="url(#nodeGlowFilter)"/>
+    <circle cx="270" cy="220" r="3.5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="248" cy="268" r="5.5" fill="#7C3AED" opacity="0.9" filter="url(#nodeGlowFilter)"/>
+    <circle cx="248" cy="268" r="3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="165" cy="272" r="6" fill="#4F46E5" opacity="0.85" filter="url(#nodeGlowFilter)"/>
+    <circle cx="165" cy="272" r="3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="138" cy="245" r="5.5" fill="#00D4FF" opacity="0.9" filter="url(#nodeGlowFilter)"/>
+    <circle cx="138" cy="245" r="3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="130" cy="200" r="6.5" fill="#7C3AED" opacity="0.85" filter="url(#nodeGlowFilter)"/>
+    <circle cx="130" cy="200" r="3.5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="140" cy="158" r="6" fill="#4F46E5" opacity="0.9" filter="url(#nodeGlowFilter)"/>
+    <circle cx="140" cy="158" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="200" cy="170" r="5" fill="#00D4FF" opacity="0.85" filter="url(#nodeGlowFilter)"/>
+    <circle cx="200" cy="170" r="2.5" fill="#ffffff" opacity="0.9"/>
+    <circle cx="230" cy="188" r="4.5" fill="#4F46E5" opacity="0.8" filter="url(#nodeGlowFilter)"/>
+    <circle cx="230" cy="188" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="222" cy="220" r="4.5" fill="#7C3AED" opacity="0.8" filter="url(#nodeGlowFilter)"/>
+    <circle cx="222" cy="220" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="192" cy="228" r="4" fill="#00D4FF" opacity="0.75" filter="url(#nodeGlowFilter)"/>
+    <circle cx="192" cy="228" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="172" cy="208" r="4.5" fill="#4F46E5" opacity="0.8" filter="url(#nodeGlowFilter)"/>
+    <circle cx="172" cy="208" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="178" cy="180" r="4" fill="#7C3AED" opacity="0.75" filter="url(#nodeGlowFilter)"/>
+    <circle cx="178" cy="180" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="200" cy="200" r="16" fill="none" stroke="url(#mainGrad)" stroke-width="1.5" opacity="0.35"/>
+    <circle cx="200" cy="200" r="10.5" fill="url(#mainGrad)" opacity="0.85" filter="url(#nodeGlowFilter)"/>
+    <circle cx="200" cy="200" r="5.5" fill="#00D4FF" opacity="1"/>
+    <circle cx="200" cy="200" r="2.5" fill="#ffffff" opacity="0.95"/>
+  </g>
+  <ellipse cx="162" cy="152" rx="68" ry="42" fill="url(#glint)" transform="rotate(-30 162 152)"/>
+  <circle cx="200" cy="200" r="126" fill="none" stroke="url(#mainGrad)" stroke-width="2" opacity="0.5"/>
+  <line x1="318" y1="318" x2="460" y2="460" stroke="url(#mainGrad)" stroke-width="44" stroke-linecap="round" opacity="0.2" filter="url(#softBlur)"/>
+  <line x1="318" y1="318" x2="455" y2="455" stroke="url(#handleGrad)" stroke-width="30" stroke-linecap="round" filter="url(#handleGlow)"/>
+  <line x1="318" y1="318" x2="450" y2="450" stroke="url(#glassEdge)" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="200" cy="200" r="153" fill="none" stroke="url(#mainGrad)" stroke-width="1" stroke-dasharray="10 7" opacity="0.28"/>
+</svg>

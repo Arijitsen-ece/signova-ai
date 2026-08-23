@@ -1,0 +1,101 @@
+# ======================================================
+# SIGNOVA AI - Production .gitignore
+# Safe for GitHub + Streamlit Cloud
+# ======================================================
+
+# ---------- Environment Variables ----------
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Streamlit secrets (NEVER upload)
+.streamlit/secrets.toml
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Build / Packaging
+build/
+dist/
+downloads/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---------- Database ----------
+# Ignore local SQLite database & WAL files
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Keep JSON sample/history structure
+!database/history.json
+!database/locations.json
+
+# ---------- Generated Reports ----------
+reports/
+exports/
+*.pdf
+
+# ---------- Temporary Images ----------
+temp/
+tmp/
+cache/
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Testing ----------
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------- OS Files ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ---------- Misc ----------
+*.bak
+*.tmp
+*.swp
+*.swo
