@@ -494,6 +494,15 @@ http://localhost:8501
 * [ ] REST API for smart city integration
 
 ---
+## 📚 Documentation
+
+| Document | Description |
+|----------|-------------|
+| Technical Design | `project-docs/Signova_AI_Technical_Design.pdf` |
+| Architecture | Mermaid diagram included in this README |
+
+--------
+
 
 # 👨‍💻 Developer
 
