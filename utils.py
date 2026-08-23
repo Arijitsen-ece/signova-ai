@@ -11,6 +11,7 @@ import logging
 import io
 import sqlite3
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from typing import Optional, List, Tuple
 import streamlit as st
 
@@ -96,7 +97,7 @@ def compute_image_hash(image_bytes: bytes) -> str:
 
 def generate_report_id() -> str:
     """Generates a human-readable report ID like SGN-20260823-A1B2."""
-    ts = datetime.now().strftime("%Y%m%d")
+    ts = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y%m%d")
     suffix = uuid.uuid4().hex[:4].upper()
     return f"SGN-{ts}-{suffix}"
 
@@ -105,7 +106,7 @@ def generate_report_id() -> str:
 def export_analysis_to_json(analysis_dict: dict) -> str:
     """Converts an analysis dictionary into formatted JSON for download."""
     export_data = {
-        "export_timestamp": datetime.now().isoformat(),
+        "export_timestamp": datetime.now(ZoneInfo("Asia/Kolkata")).isoformat(),
         "app": "Signova AI",
         "version": "3.0",
         "powered_by": "Google Gemini",
@@ -208,7 +209,7 @@ class DatabaseManager:
                 """, (
                     rec.get("id", str(uuid.uuid4())),
                     rec.get("report_id", generate_report_id()),
-                    rec.get("timestamp", datetime.now(timezone.utc).isoformat()),
+                    rec.get("timestamp", datetime.now(ZoneInfo("Asia/Kolkata")).isoformat()),
                     rec.get("image_hash", ""),
                     rec.get("sign_type", "Unknown"),
                     rec.get("confidence", 0),
@@ -234,7 +235,7 @@ class DatabaseManager:
         lat, lon = self._resolve_city(city)
         record_id = str(uuid.uuid4())
         report_id = generate_report_id()
-        now = datetime.now(timezone.utc).isoformat()
+        now = datetime.now(ZoneInfo("Asia/Kolkata")).isoformat()
 
         # Save thumbnail image
         image_path = None
@@ -408,7 +409,7 @@ class DatabaseManager:
 
     def get_stats(self) -> dict:
         """Returns aggregated dashboard statistics."""
-        today = datetime.now().strftime("%Y-%m-%d")
+        today = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y-%m-%d")
         cursor = self._conn.cursor()
 
         cursor.execute("SELECT COUNT(*) FROM scans")
@@ -462,7 +463,7 @@ class DatabaseManager:
         try:
             self._conn.execute(
                 "INSERT INTO voice_logs (scan_id, language, timestamp) VALUES (?,?,?)",
-                (scan_id, language, datetime.now(timezone.utc).isoformat()),
+                (scan_id, language, datetime.now(ZoneInfo("Asia/Kolkata")).isoformat()),
             )
             self._conn.commit()
         except Exception as e:
@@ -542,8 +543,8 @@ def generate_pdf_report(
         if not report_id:
             report_id = generate_report_id()
 
-        ts      = datetime.now().strftime("%B %d, %Y  %I:%M %p")
-        ts_file = datetime.now().strftime("%Y%m%d_%H%M%S")
+        ts      = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d %b %Y · %I:%M %p IST")
+        ts_file = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y%m%d_%H%M%S")
 
         sign_type     = getattr(analysis, "sign_type",
                         getattr(analysis, "classification", "Unknown"))
@@ -655,7 +656,7 @@ def generate_pdf_report(
         card_w = (PAGE_W - 2*M - 3*6) / 4
         info_items = [
             ("REPORT ID", report_id, INDIGO),
-            ("TIMESTAMP", datetime.now().strftime("%d %b %Y, %H:%M"), CYAN),
+            ("TIMESTAMP", datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d %b %Y · %I:%M %p IST"), CYAN),
             ("LOCATION", city or "Not specified", VIOLET),
             ("VERSION", "Signova AI v3.0", DARK),
         ]

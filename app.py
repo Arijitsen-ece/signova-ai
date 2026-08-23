@@ -9,6 +9,7 @@ import io
 import logging
 import os
 from datetime import datetime, date
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 import streamlit as st
@@ -1157,66 +1158,70 @@ with tab_map:
 
             st.caption(f"Showing {len(filtered_locs)} of {len(valid_locs)} locations")
 
-            if filtered_locs:
-                try:
-                    import folium
-                    from folium.plugins import MarkerCluster, HeatMap
-                    from streamlit_folium import st_folium
+            try:
+                import folium
+                from folium.plugins import MarkerCluster, HeatMap
+                from streamlit_folium import st_folium
 
-                    # Center map
+                # Center map
+                if filtered_locs:
                     avg_lat = sum(l["lat"] for l in filtered_locs) / len(filtered_locs)
                     avg_lon = sum(l["lon"] for l in filtered_locs) / len(filtered_locs)
+                else:
+                    avg_lat, avg_lon = 20.5937, 78.9629
 
-                    m = folium.Map(
-                        location=[avg_lat, avg_lon],
-                        zoom_start=4,
-                        tiles="CartoDB dark_matter",
-                        control_scale=True,
-                    )
+                m = folium.Map(
+                    location=[avg_lat, avg_lon],
+                    zoom_start=4 if filtered_locs else 3,
+                    tiles="CartoDB dark_matter",
+                    control_scale=True,
+                )
 
-                    # Marker cluster
-                    cluster = MarkerCluster(name="Sign Clusters").add_to(m)
+                # Marker cluster
+                cluster = MarkerCluster(name="Sign Clusters").add_to(m)
 
-                    for loc in filtered_locs:
-                        risk_score = loc.get("risk_score") or 0
-                        sign_type = loc.get("sign_type") or "Unknown"
-                        city_name = loc.get("city") or "Unknown"
-                        confidence = loc.get("confidence") or 0
-                        ts = (loc.get("timestamp") or "")[:10]
+                for loc in filtered_locs:
+                    risk_score = loc.get("risk_score") or 0
+                    sign_type = loc.get("sign_type") or "Unknown"
+                    city_name = loc.get("city") or "Unknown"
+                    confidence = loc.get("confidence") or 0
+                    ts = (loc.get("timestamp") or "")[:10]
 
-                        # Color by risk
-                        if risk_score >= 66:
-                            color, icon_color = "red", "white"
-                        elif risk_score >= 36:
-                            color, icon_color = "orange", "white"
-                        else:
-                            color, icon_color = "blue", "white"
+                    # Color by risk
+                    if risk_score >= 66:
+                        color, icon_color = "red", "white"
+                    elif risk_score >= 36:
+                        color, icon_color = "orange", "white"
+                    else:
+                        color, icon_color = "blue", "white"
 
-                        popup_html = f"""
-                        <div style="font-family:Inter,sans-serif;min-width:180px">
-                          <b style="color:#00D9FF">{sign_type}</b><br>
-                          📍 {city_name}<br>
-                          🎯 Confidence: {confidence}%<br>
-                          ⚡ Risk: {risk_score}/100<br>
-                          📅 {ts}
-                        </div>
-                        """
-                        folium.Marker(
-                            location=[loc["lat"], loc["lon"]],
-                            popup=folium.Popup(popup_html, max_width=220),
-                            tooltip=f"{sign_type} — {city_name}",
-                            icon=folium.Icon(color=color, icon="info-sign"),
-                        ).add_to(cluster)
+                    popup_html = f"""
+                    <div style="font-family:Inter,sans-serif;min-width:180px">
+                      <b style="color:#00D9FF">{sign_type}</b><br>
+                      📍 {city_name}<br>
+                      🎯 Confidence: {confidence}%<br>
+                      ⚡ Risk: {risk_score}/100<br>
+                      📅 {ts}
+                    </div>
+                    """
+                    folium.Marker(
+                        location=[loc["lat"], loc["lon"]],
+                        popup=folium.Popup(popup_html, max_width=220),
+                        tooltip=f"{sign_type} — {city_name}",
+                        icon=folium.Icon(color=color, icon="info-sign"),
+                    ).add_to(cluster)
 
-                    # Heatmap layer
+                # Heatmap layer
+                if filtered_locs:
                     heat_data = [[l["lat"], l["lon"]] for l in filtered_locs]
                     HeatMap(heat_data, name="Risk Heatmap", radius=20, blur=15).add_to(m)
-                    folium.LayerControl().add_to(m)
+                folium.LayerControl().add_to(m)
 
-                    st_folium(m, width=None, height=480, returned_objects=[])
+                st_folium(m, width="stretch", height=520)
 
-                except ImportError:
-                    # Fallback to native Streamlit map
+            except ImportError:
+                # Fallback to native Streamlit map
+                if filtered_locs:
                     map_df = pd.DataFrame(filtered_locs)[["lat", "lon"]]
                     st.map(map_df, zoom=3)
 
@@ -1311,8 +1316,8 @@ with tab_history:
 
             ts_raw = rec.get("timestamp", "")
             try:
-                ts_dt = datetime.fromisoformat(ts_raw.replace("Z", "+00:00"))
-                ts_fmt = ts_dt.strftime("%b %d, %Y  %H:%M")
+                ts_dt = datetime.fromisoformat(ts_raw.replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Kolkata"))
+                ts_fmt = ts_dt.strftime("%d %b %Y · %I:%M %p IST")
             except Exception:
                 ts_fmt = ts_raw[:16]
 

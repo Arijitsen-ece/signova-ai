@@ -167,5 +167,45 @@
     "location_city": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "c527b23c-e09c-469a-98c4-0e3f7de8435e",
+    "report_id": "SGN-20260824-71F5",
+    "timestamp": "2026-08-24T00:50:49.283929+05:30",
+    "image_hash": "9454dc6972836c9f69fca2bd8156bb457483512584c1a7a1ff0a3dc4e453f86d",
+    "sign_type": "Parking Information and Restriction",
+    "confidence": 95,
+    "quick_meaning": "This set of signs indicates designated parking areas for cars and two-wheelers, and explicitly prohibits parking in the area marked by the \"NO PARKING\" sign.",
+    "hindi": "यह संकेतों का समूह कारों और दोपहिया वाहनों के लिए निर्धारित पार्किंग क्षेत्रों को इंगित करता है, और 'नो पार्किंग' संकेत द्वारा चिह्नित क्षेत्र में पार्किंग स्पष्ट रूप से प्रतिबंधित करता है।",
+    "bengali": "এই চিহ্নগুলি গাড়ি এবং দুই চাকার গাড়ির জন্য নির্দিষ্ট পার্কিং এলাকা নির্দেশ করে এবং 'নো পার্কিং' চিহ্ন দ্বারা চিহ্নিত এলাকায় পার্কিং স্পষ্টভাবে নিষিদ্ধ।",
+    "ocr_text": "CAR PARKING TWO WHEELER PARKING NO PARKING",
+    "restrictions": [
+      "Parking is prohibited in areas marked by the 'NO PARKING' sign."
+    ],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "6fba3e6c-b2f6-41bd-ae7e-86f4ce143a43",
+    "report_id": "SGN-20260824-D523",
+    "timestamp": "2026-08-24T00:51:03.623542+05:30",
+    "image_hash": "9454dc6972836c9f69fca2bd8156bb457483512584c1a7a1ff0a3dc4e453f86d",
+    "sign_type": "Parking Information and Restriction",
+    "confidence": 95,
+    "quick_meaning": "This image displays three signs: one indicating an area for car parking, another for two-wheeler parking, and a third explicitly stating that no parking is allowed.",
+    "hindi": "यह छवि तीन संकेत प्रदर्शित करती है: एक कार पार्किंग के लिए, दूसरा दोपहिया वाहन पार्किंग के लिए, और तीसरा स्पष्ट रूप से बताता है कि पार्किंग की अनुमति नहीं है।",
+    "bengali": "এই ছবিতে তিনটি সাইন দেখানো হয়েছে: একটি গাড়ির পার্কিংয়ের জন্য, অন্যটি দুই চাকার গাড়ির পার্কিংয়ের জন্য, এবং তৃতীয়টি স্পষ্টভাবে নির্দেশ করে যে এখানে পার্কিং নিষিদ্ধ।",
+    "ocr_text": "CAR PARKING TWO WHEELER PARKING NO PARKING",
+    "restrictions": [
+      "Parking is prohibited in areas marked with the 'NO PARKING' sign."
+    ],
+    "risk_score": 0,
+    "warning_level": "low",
+    "location_city": "Punjab",
+    "lat": null,
+    "lon": null
   }
 ]
